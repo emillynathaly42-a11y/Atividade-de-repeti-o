@@ -1,23 +1,17 @@
-let menu = true;
-let respostas = 0;
-
-while(menu == true){
-    respostas = Number(prompt("(1) inserir produtos\n(2) listas produto\n(3) sair "));
-    switch (respostas){
-        case 1: 
-        alert("Voce escolhe adição um produto.")
-        respostas = 0 
-    break;
-     case 2:
-        alert("Voce escolheu listar os produtos.")
-    respostas= 0
-    break;
-     case 3: 
-    menu = false
-    break;
-       default:
-        alert("Voce não escolheu uma opção valida. ")
-        break;
-
-    }
-}
+let soma = 0;
+let contador = 0;
+let numero;
+do {
+numero = Number(prompt("Digite um número (ou 0 para parar):"));
+ if (numero !== 0) {
+        soma = soma + numero; // Somando a cada iteração
+        contador++;           // Contando a cada iteração
+ }
+ } while (numero !== 0);
+ let media = contador > 0 ? soma / contador : 0;
+ alert(
+    `Resultados:\n\n 
+    • Quantidade de números digitados: ${contador}\n 
+    • Soma total: ${soma}\n 
+    • Média: ${media}`
+);
